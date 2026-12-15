@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RedWhite TV</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+
+<div id="app" class="app-shell">
+  <aside id="sidebar" class="sidebar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">REDWHITE TV</span>
+    </div>
+
+    <div class="m3u-box">
+      <input id="m3uInput" class="focusable m3u-input" type="text" placeholder="Paste M3U / M3U8 URL...">
+      <button id="loadM3uBtn" class="focusable btn-red" type="button">Add &amp; Load Playlist</button>
+      <select id="savedPlaylistsSelect" class="focusable m3u-input" aria-label="Saved Playlists"></select>
+      <button id="deletePlaylistBtn" class="focusable btn-light" type="button">Delete Selected</button>
+    </div>
+
+    <div id="categoryList" class="category-list" aria-label="Channel Categories"></div>
+  </aside>
+
+  <main class="main-content">
+    <header class="top-bar">
+      <input id="searchInput" class="focusable search-input" type="text" placeholder="Search channels...">
+      <div id="statusText" class="status-text">Ready</div>
+    </header>
+
+    <section id="channelGrid" class="channel-grid"></section>
+  </main>
+</div>
+
+<div id="playerModal" class="player-modal hidden" role="dialog" aria-modal="true" aria-label="Media Player">
+  <video id="videoPlayer" class="video-player" playsinline autoplay></video>
+
+  <div id="playerTopBar" class="player-topbar">
+    <div class="player-live-pill">
+      <span class="live-dot"></span>
+      <span id="playerStateBadge">STREAM</span>
+    </div>
+    <div id="nowPlayingTitle" class="now-playing-title">Channel</div>
+  </div>
+
+  <div id="streamErrorBox" class="stream-error-box hidden" role="alert">
+    <div class="stream-error-icon">!</div>
+    <div class="stream-error-title">Stream Error</div>
+    <div id="streamErrorMessage" class="stream-error-message">Could not play this channel stream.</div>
+    <div class="stream-error-actions">
+      <button id="retryStreamBtn" class="focusable btn-red" type="button">Retry Stream</button>
+      <button id="errorNextBtn" class="focusable btn-light" type="button">Next Channel</button>
+      <button id="errorCloseBtn" class="focusable btn-light" type="button">Close</button>
+    </div>
+  </div>
+
+  <div id="playerHud" class="player-hud">
+    <div class="player-actions">
+      <button id="prevChannelBtn" class="focusable btn-light" type="button">Prev</button>
+      <button id="nextChannelBtn" class="focusable btn-light" type="button">Next</button>
+      <button id="favBtn" class="focusable btn-light" type="button">&#9734; Favourite</button>
+      <button id="toggleMuteBtn" class="focusable btn-light" type="button">Mute</button>
+      <button id="closePlayerBtn" class="focusable btn-red" type="button">Back (Esc)</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
