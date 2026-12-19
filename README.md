@@ -32,7 +32,7 @@ A web-based **M3U / M3U8 IPTV and live stream player** designed with smooth focu
 
 ---
 
-## How to Run
-1. Clone or download the repository.
-2. Open `index.html` in a browser (or serve via a local web server).
-3. Enter an M3U/M3U8 playlist URL or pick from saved playlists to start watching.
+## 🚀 How to Run
+1. 📥 Clone or download the repository.
+2. 🌐 Open `index.html` in a browser (or serve via a local web server).
+3. 🔗 Enter an M3U/M3U8 playlist URL or pick from saved playlists to start watching.
