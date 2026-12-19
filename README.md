@@ -9,12 +9,12 @@ A web-based **M3U / M3U8 IPTV and live stream player** designed with smooth focu
 
 ---
 
-## Key Features
-- **Playlist Management:** Add custom M3U/M3U8 URLs, switch between saved playlists, and safely delete entries with two-step confirmation.
-- **Instant Filtering & Search:** Filter channels by group/category (including `★ Favourites`) or search by channel name in real time.
-- **Smooth Grid & Focus Navigation:** Batch-renders channel cards for responsive scrolling and supports keyboard / directional navigation (`Arrow` keys, `Enter`, `Esc`, `F`).
-- **HLS & Native Playback:** Uses `hls.js` when supported for `.m3u8` streams with fallback to native HTML5 `<video>`, live status badges, auto-hiding HUD, and retry/next controls on stream errors.
-- **Local Persistence:** Saves active playlist URL, favourites, last viewed channel/filter state, and parsed channel cache in `localStorage`.
+## ✨ Key Features
+- 📋 **Playlist Management:** Add custom M3U/M3U8 URLs, switch between saved playlists, and safely delete entries with two-step confirmation.
+- 🔍 **Instant Filtering & Search:** Filter channels by group/category (including `★ Favourites`) or search by channel name in real time.
+- 🎮 **Smooth Grid & Focus Navigation:** Batch-renders channel cards for responsive scrolling and supports keyboard / directional navigation (`Arrow` keys, `Enter`, `Esc`, `F`).
+- ▶️ **HLS & Native Playback:** Uses `hls.js` when supported for `.m3u8` streams with fallback to native HTML5 `<video>`, live status badges, auto-hiding HUD, and retry/next controls on stream errors.
+- 💾 **Local Persistence:** Saves active playlist URL, favourites, last viewed channel/filter state, and parsed channel cache in `localStorage`.
 
 ---
 
