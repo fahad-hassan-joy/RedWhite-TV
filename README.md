@@ -25,10 +25,10 @@ A web-based **M3U / M3U8 IPTV and live stream player** designed with smooth focu
 
 ---
 
-## Project Structure
-- `index.html` — Main layout, sidebar controls, channel grid, and player modal.
-- `style.css` — Theme variables, grid/sidebar layout, focus highlights, and responsive rules.
-- `app.js` — M3U parser, `localStorage` cache/favourites, virtualized batch rendering, HLS player, and key handler.
+## 📂 Project Structure
+- 📄 `index.html` — Main layout, sidebar controls, channel grid, and player modal.
+- 🎨 `style.css` — Theme variables, grid/sidebar layout, focus highlights, and responsive rules.
+- ⚙️ `app.js` — M3U parser, `localStorage` cache/favourites, virtualized batch rendering, HLS player, and key handler.
 
 ---
 
