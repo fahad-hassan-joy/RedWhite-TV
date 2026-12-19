@@ -18,10 +18,10 @@ A web-based **M3U / M3U8 IPTV and live stream player** designed with smooth focu
 
 ---
 
-## Application Flow
-1. **Load & Cache:** Reads active URL and cached channel list from `localStorage` for instant initial display, then fetches and parses fresh M3U data in the background.
-2. **Browse & Filter:** Updates channel cards dynamically based on selected category and search input.
-3. **Play & Recover:** Opens the full-screen player modal, initializes stream playback, shows HUD controls, and provides recovery actions if a stream fails.
+## 🔄 Application Flow
+1. ⚡ **Load & Cache:** Reads active URL and cached channel list from `localStorage` for instant initial display, then fetches and parses fresh M3U data in the background.
+2. 🗂️ **Browse & Filter:** Updates channel cards dynamically based on selected category and search input.
+3. 🎬 **Play & Recover:** Opens the full-screen player modal, initializes stream playback, shows HUD controls, and provides recovery actions if a stream fails.
 
 ---
 
