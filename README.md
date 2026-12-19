@@ -20,6 +20,7 @@ A web-based **M3U / M3U8 IPTV and live stream player** designed with smooth focu
 ## 📸 Screenshots
 
 ![RedWhite TV Screenshot 1](<Screenshot of RedWhite TV.png>)
+![RedWhite TV Screenshot 2](<Screenshot of RedWhite TV (2).png>)
 
 ## 🔄 Application Flow
 1. ⚡ **Load & Cache:** Reads active URL and cached channel list from `localStorage` for instant initial display, then fetches and parses fresh M3U data in the background.
