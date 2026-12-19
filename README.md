@@ -17,6 +17,9 @@ A web-based **M3U / M3U8 IPTV and live stream player** designed with smooth focu
 - 💾 **Local Persistence:** Saves active playlist URL, favourites, last viewed channel/filter state, and parsed channel cache in `localStorage`.
 
 ---
+## 📸 Screenshots
+
+![RedWhite TV Screenshot 1](<Screenshot of RedWhite TV.png>)
 
 ## 🔄 Application Flow
 1. ⚡ **Load & Cache:** Reads active URL and cached channel list from `localStorage` for instant initial display, then fetches and parses fresh M3U data in the background.
